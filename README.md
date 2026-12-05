@@ -13,6 +13,9 @@ Mi camino en programación: desde cero hasta **ciberseguridad web** (Bug Bounty)
 | 6. Seguridad web | PortSwigger Academy, Burp Suite, OWASP Top 10 |
 | 7. Bug Bounty | Reportar fallos a empresas que lo permiten |
 
+## 📘 Curso actual
+Fundamentos de Programación: **7 dic 2026 – 27 mar 2027**. Ver [SILABO.md](SILABO.md) y [notas](evaluaciones/notas.md).
+
 ## 📁 Cómo está organizado
 ```
 semana-01/
@@ -22,4 +25,4 @@ semana-01/
 ```
 
 ## ✅ Progreso
-- [ ] Semana 1 — Lo básico de Python
+- [ ] Semana 1 (7 – 13 dic) — Lo básico de Python
